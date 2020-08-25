@@ -9,7 +9,8 @@ If packages parameter contains same java.* packages or classes use **-Xbootclass
   <summary>Click to expand!</summary>
 The only class that must be loaded with the bootstrap class loader is kotlinx.fuzzer.coverage.BranchTracker. A more elegant solution for java.* coverage would be moving this class into separate module Tracker and using -Xbootclasspath/a:../Tracker/build/classes/java/main option.
 
-Now it is not implemented as it does not seem necessary.
+
+_Now it is not implemented as it does not seem necessary._
 
 To do this Tracker class should be available for other classes only with reflection. Use this code:
 ```
